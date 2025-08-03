@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing</title>
+    <style>
+        body{
+            background-color:rgb(133, 151, 151);
+            
+        }
+        header{
+            font-size: 300%;
+            font-family: sans-serif;
+            font-weight: 900;
+        }
+        .button{
+            margin-left: 5%;
+            background-color:black;
+            color: aqua;
+            border-radius: 8px;
+            font-size: 200%;
+        }
+        
+        .input{
+            color: aqua;
+            background-color: black;
+            border-radius: 8px;
+            font-size: 200%;
+            width:30% ;
+            
+        }
+        .input::placeholder{
+            color: aqua;
+        }
+        h2{
+            font-size: 200%;
+            font-family: sans-serif;
+            font-weight: 450%
+        }
+        h1{
+            font-size: 250%;
+            font-family: sans-serif;
+            font-weight: 500%
+        }
+
+        .restart{
+            margin-left: 5%;
+            background-color:black;
+            color: aqua;
+            border-radius: 8px;
+            font-size: 200%;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <header>Number GuessingGame</header>
+    <h1 id="headline">Bitte rate die Zahl!</h1>
+    <h2 id="displayTries">Versuche: 0</h2>
+
+    <form onsubmit="guessTheNumber(); return false">
+        <input class="input" id="myNumber" type="number" required placeholder="Zahl Eingeben">
+        <button class="button" >Raten!</button>
+        <button onclick="location.reload()" class="restart" >Neustart!</button>
+    </form>
+
+    
+
+    <form onsubmit="passwortEingeben(); return false">
+        <input class="code" id="code" type="text"required placeholder="Passwort eingeben">
+        <button>Log in</button>
+    </form>
+
+    
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
